@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T22:15:04.182002+00:00",
+  "conservative": {
+    "predictions": {
+      "SLV": 0.0021094102886947555,
+      "EEM": 0.0006588931710985947,
+      "TLH": 0.00011625423819187996,
+      "TLT": 2.3906489148314306e-05,
+      "GDX": 0.0020167421186689603,
+      "IAU": 0.0014067546673996209
+    },
+    "actions": {
+      "SLV": "buy",
+      "EEM": "hold",
+      "TLH": "hold",
+      "TLT": "hold",
+      "GDX": "hold",
+      "IAU": "hold"
+    },
+    "total_value": 1826848.5918360902,
+    "cash": 1826848.5918360902,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.102758,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 10.28% >= 10.00%",
+      "paused_since": "2026-11-13"
+    },
+    "shadow": {
+      "total_value": 1789159.9239894105,
+      "cash": 1431331.539330597,
+      "positions": {
+        "SLV": {
+          "quantity": 8751,
+          "avg_price": 40.88999938964844
+        }
+      }
+    },
+    "reconciliation": {
+      "date": "2026-12-07",
+      "hit_rate": 0.16666666666666666,
+      "ic": -0.491590995887975
+    }
+  },
+  "experimental": {
+    "predictions": {
+      "NVDA": 0.0031539564101508363,
+      "AMD": 0.0026344397516823454,
+      "MRVL": 0.003081318820899129,
+      "AVGO": 0.002884354700546996,
+      "AMAT": 0.001740955680127669
+    },
+    "actions": {
+      "NVDA": "buy",
+      "AMD": "buy",
+      "MRVL": "buy",
+      "AVGO": "buy",
+      "AMAT": "hold"
+    },
+    "total_value": 2507963.33397644,
+    "cash": 2507963.33397644,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.147572,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 14.76% >= 10.00%",
+      "paused_since": "2026-11-12"
+    },
+    "shadow": {
+      "total_value": 2349267.9229962155,
+      "cash": 470161.8745037839,
+      "positions": {
+        "NVDA": {
+          "quantity": 3590,
+          "avg_price": 130.8699951171875
+        },
+        "AMD": {
+          "quantity": 1096,
+          "avg_price": 428.69000244140625
+        },
+        "AVGO": {
+          "quantity": 1514,
+          "avg_price": 310.2200012207031
+        },
+        "MRVL": {
+          "quantity": 3202,
+          "avg_price": 146.7100067138672
+        }
+      }
+    }
+  },
+  "cyclical": {
+    "predictions": {
+      "FCX": 0.0008997381276051957,
+      "CF": 0.0006251667791343123,
+      "CLF": -0.0025413460126838612
+    },
+    "actions": {
+      "FCX": "hold",
+      "CF": "hold",
+      "CLF": "hold"
+    },
+    "total_value": 1761269.4245078275,
+    "cash": 1761269.4245078275,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.119365,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 11.94% >= 10.00%",
+      "paused_since": "2026-11-13"
+    },
+    "shadow": {
+      "total_value": 1824519.5345427701,
+      "cash": 2189416.360302658,
+      "positions": {
+        "CLF": {
+          "quantity": -31108,
+          "avg_price": 11.729999542236328
+        }
+      }
+    }
+  },
+  "shipping": {
+    "predictions": {
+      "SBLK": 0.0012601350095456667,
+      "DSX": 0.0010554366702247638,
+      "ZIM": 0.0010223976572767105
+    },
+    "actions": {
+      "SBLK": "hold",
+      "DSX": "hold",
+      "ZIM": "hold"
+    },
+    "total_value": 1993818.1425414276,
+    "cash": 1595063.0967040253,
+    "positions": {
+      "ZIM": {
+        "quantity": 12752,
+        "avg_price": 31.270000457763672
+      }
+    },
+    "risk": {
+      "tier": "normal",
+      "size_multiplier": 1.0,
+      "drawdown_pct": 0.003088,
+      "paused": false,
+      "paused_reason": "",
+      "paused_since": ""
+    },
+    "shadow": {
+      "total_value": 1993818.1425414276,
+      "cash": 1595063.0967040253,
+      "positions": {
+        "ZIM": {
+          "quantity": 12752,
+          "avg_price": 31.270000457763672
+        }
+      }
+    }
+  }
+}

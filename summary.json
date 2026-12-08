@@ -2,34 +2,34 @@
   "start_date": "2026-03-10",
   "portfolios": {
     "conservative": {
-      "total_days": 195,
+      "total_days": 196,
       "initial_value": 2000000,
       "current_value": 1826848.5918360902,
       "peak_value": 2036071.3234686279,
       "total_return_pct": -8.6576,
       "max_drawdown_pct": -10.5172,
-      "sharpe_ratio": -0.9008
+      "sharpe_ratio": -0.8984
     },
     "experimental": {
-      "total_days": 195,
+      "total_days": 196,
       "initial_value": 2000000,
       "current_value": 2507963.33397644,
       "peak_value": 2942139.35060852,
       "total_return_pct": 25.3982,
       "max_drawdown_pct": -14.7572,
-      "sharpe_ratio": 1.2444
+      "sharpe_ratio": 1.2412
     },
     "cyclical": {
-      "total_days": 195,
+      "total_days": 196,
       "initial_value": 2000000,
       "current_value": 1761269.4245078275,
       "peak_value": 2000000.0,
       "total_return_pct": -11.9365,
       "max_drawdown_pct": -11.9557,
-      "sharpe_ratio": -1.7679
+      "sharpe_ratio": -1.7633
     },
     "shipping": {
-      "total_days": 195,
+      "total_days": 196,
       "initial_value": 2000000,
       "current_value": 1993818.1425414276,
       "peak_value": 2000000.0,
@@ -4751,9 +4751,44 @@
         "drawdown_pct": 0.003088,
         "shadow_total_value": 1993818.1425414276
       }
+    },
+    {
+      "date": "2026-12-08",
+      "conservative": {
+        "total_value": 1826848.5918360902,
+        "cash": 1826848.5918360902,
+        "n_positions": 0,
+        "risk_tier": "paused",
+        "drawdown_pct": 0.102758,
+        "shadow_total_value": 1789159.9239894105
+      },
+      "experimental": {
+        "total_value": 2507963.33397644,
+        "cash": 2507963.33397644,
+        "n_positions": 0,
+        "risk_tier": "paused",
+        "drawdown_pct": 0.147572,
+        "shadow_total_value": 2349267.9229962155
+      },
+      "cyclical": {
+        "total_value": 1761269.4245078275,
+        "cash": 1761269.4245078275,
+        "n_positions": 0,
+        "risk_tier": "paused",
+        "drawdown_pct": 0.119365,
+        "shadow_total_value": 1824519.5345427701
+      },
+      "shipping": {
+        "total_value": 1993818.1425414276,
+        "cash": 1595063.0967040253,
+        "n_positions": 1,
+        "risk_tier": "normal",
+        "drawdown_pct": 0.003088,
+        "shadow_total_value": 1993818.1425414276
+      }
     }
   ],
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "currency": "GBP",
   "currency_symbol": "\u00a3"
 }

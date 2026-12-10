@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:15:04.170312+00:00",
+  "conservative": {
+    "predictions": {
+      "TLT": 2.3906489148314306e-05,
+      "TLH": 0.00011625423819187996,
+      "EEM": 0.0006588931710985947,
+      "SLV": 0.0027219689199437023,
+      "IAU": 0.0014067546673996209,
+      "GDX": 0.0020167421186689603
+    },
+    "actions": {
+      "TLT": "hold",
+      "TLH": "hold",
+      "EEM": "hold",
+      "SLV": "buy",
+      "IAU": "hold",
+      "GDX": "hold"
+    },
+    "total_value": 1826848.5918360902,
+    "cash": 1826848.5918360902,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.102758,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 10.28% >= 10.00%",
+      "paused_since": "2026-11-13"
+    },
+    "shadow": {
+      "total_value": 1803368.4445582582,
+      "cash": 1442713.6187983705,
+      "positions": {
+        "SLV": {
+          "quantity": 8484,
+          "avg_price": 42.5099983215332
+        }
+      }
+    },
+    "reconciliation": {
+      "date": "2026-12-09",
+      "hit_rate": 0.3333333333333333,
+      "ic": -0.9772011300613953
+    }
+  },
+  "experimental": {
+    "predictions": {
+      "AMD": -0.0025270974401174788,
+      "AVGO": 0.0020253566344989237,
+      "MRVL": 0.0015238097645490873,
+      "AMAT": 0.001740955680127669,
+      "NVDA": 0.0024903711749607745
+    },
+    "actions": {
+      "AMD": "hold",
+      "AVGO": "buy",
+      "MRVL": "hold",
+      "AMAT": "hold",
+      "NVDA": "buy"
+    },
+    "total_value": 2507963.33397644,
+    "cash": 2507963.33397644,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.147572,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 14.76% >= 10.00%",
+      "paused_since": "2026-11-12"
+    },
+    "shadow": {
+      "total_value": 2355081.9028240964,
+      "cash": 1413343.6041180417,
+      "positions": {
+        "AVGO": {
+          "quantity": 1488,
+          "avg_price": 316.3699951171875
+        },
+        "NVDA": {
+          "quantity": 3546,
+          "avg_price": 132.82000732421875
+        }
+      }
+    }
+  },
+  "cyclical": {
+    "predictions": {
+      "FCX": 0.00037902841354498385,
+      "CLF": 0.0018738411574630517,
+      "CF": 0.0006251667791343123
+    },
+    "actions": {
+      "FCX": "hold",
+      "CLF": "hold",
+      "CF": "hold"
+    },
+    "total_value": 1761269.4245078275,
+    "cash": 1761269.4245078275,
+    "positions": {},
+    "risk": {
+      "tier": "paused",
+      "size_multiplier": 0.0,
+      "drawdown_pct": 0.119365,
+      "paused": true,
+      "paused_reason": "Drawdown limit hit: 11.94% >= 10.00%",
+      "paused_since": "2026-11-13"
+    },
+    "shadow": {
+      "total_value": 1824519.5345427701,
+      "cash": 2189416.360302658,
+      "positions": {
+        "CLF": {
+          "quantity": -31108,
+          "avg_price": 11.729999542236328
+        }
+      }
+    }
+  },
+  "shipping": {
+    "predictions": {
+      "DSX": -0.0016246137364908531,
+      "ZIM": 0.0056690650977219495,
+      "SBLK": -0.0017290751575366726
+    },
+    "actions": {
+      "DSX": "hold",
+      "ZIM": "buy",
+      "SBLK": "hold"
+    },
+    "total_value": 2011842.7592520905,
+    "cash": 1609494.2561545563,
+    "positions": {
+      "ZIM": {
+        "quantity": 12308,
+        "avg_price": 32.689998626708984
+      }
+    },
+    "risk": {
+      "tier": "normal",
+      "size_multiplier": 1.0,
+      "drawdown_pct": 0.0,
+      "paused": false,
+      "paused_reason": "",
+      "paused_since": ""
+    },
+    "shadow": {
+      "total_value": 2011842.7592520905,
+      "cash": 1609494.2561545563,
+      "positions": {
+        "ZIM": {
+          "quantity": 12308,
+          "avg_price": 32.689998626708984
+        }
+      }
+    }
+  }
+}
